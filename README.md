@@ -1,4 +1,4 @@
-# 🐀 QUORIX MOD v3.0.0
+# QUORIX MOD v3.0.0
 
 Steam oyunlarını ara, kütüphanene ekle. Sade, hızlı, açık kaynak.
 
