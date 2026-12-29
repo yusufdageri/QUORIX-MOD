@@ -1,0 +1,74 @@
+body { isolation: isolate; }
+body::before {
+  content: ""; position: fixed; inset: 29px 0 auto; height: 260px; z-index: -1;
+  pointer-events: none; background: radial-gradient(ellipse at 20% 0%, #5948ac24, transparent 55%),
+    radial-gradient(ellipse at 85% 0%, #3477b51c, transparent 48%);
+  animation: ambient-light 12s ease-in-out infinite alternate;
+}
+.wb-icon, .brand-icon {
+  color: transparent; background: #101218 url('../logo.png') center / 82% auto no-repeat;
+  border: 1px solid #51497b; overflow: hidden; flex: none;
+}
+.brand-icon { width: 36px; height: 36px; box-shadow: 0 0 14px #7865ed38; }
+.wb-icon { width: 18px; height: 18px; background-size: 90% auto; border-radius: 4px; }
+.topbar { background: #161922ed; backdrop-filter: blur(14px); }
+.topbar::after {
+  content: ""; position: absolute; bottom: -1px; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, #8975ff99, #50a9ff88, transparent);
+  background-size: 200% 100%; animation: light-line 8s linear infinite; pointer-events: none;
+}
+.game-card { transition: border-color .2s, box-shadow .2s, transform .2s; }
+.game-card:hover { transform: translateY(-2px); border-color: #7466b9; box-shadow: 0 5px 18px #7761e529; }
+.add-btn:hover, .search-btn:hover { box-shadow: 0 0 13px #8e78ff66; }
+.tab.active::after, .cat-btn.active { box-shadow: 0 0 12px #8e78ff38; }
+.toast-stack { position: fixed; z-index: 60; top: 40px; right: 14px; width: min(340px, 90vw); display: flex; flex-direction: column; gap: 7px; pointer-events: none; }
+.stack-notice { display: flex; align-items: center; gap: 9px; padding: 10px 12px; border: 1px solid #38674f; border-radius: 10px; background: #20352df5; color: var(--text); box-shadow: 0 6px 22px #0005; font-size: 12px; overflow-wrap: anywhere; animation: notice-in .2s ease-out; }
+.stack-notice .icon { color: var(--success); width: 16px; height: 16px; }
+.stack-notice.pending { background: #29243df5; border-color: #62549a; }
+.stack-notice.pending .icon { color: var(--accent); }
+.stack-notice.error { background: #39232cf5; border-color: #784150; }
+.stack-notice.error .icon { color: var(--error); }
+@keyframes ambient-light { from { opacity: .65; } to { opacity: 1; } }
+@keyframes light-line { from { background-position: 0 0; } to { background-position: 200% 0; } }
+@keyframes notice-in { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  body::before, .topbar::after, .stack-notice { animation: none; }
+  .game-card:hover { transform: none; }
+}
+
+/* Five columns on desktop, with 25 items per page. */
+.game-grid, #libGrid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.cover img { image-rendering: auto; }
+#libGrid .cover { aspect-ratio: 616 / 353; }
+.brand, .brand *, .wb-left, .wb-left * {
+  cursor: default; user-select: none; -webkit-user-select: none;
+  -webkit-user-drag: none; -webkit-app-region: no-drag;
+}
+.wb-left { -webkit-app-region: drag; }
+.stack-notice { pointer-events: auto; }
+.notice-label { flex: 1; min-width: 0; }
+.notice-close {
+  display: grid; place-items: center; flex: none; width: 24px; height: 24px;
+  border: 1px solid transparent; border-radius: 6px; background: transparent;
+  color: var(--muted); font-size: 19px; line-height: 1;
+}
+.notice-close:hover { background: #ffffff18; border-color: #ffffff30; color: white; }
+body::before {
+  height: 380px;
+  background: radial-gradient(ellipse at 18% 0%, #8064ff38, transparent 52%),
+    radial-gradient(ellipse at 83% 0%, #369bff2e, transparent 49%);
+  animation: ambient-drift 9s ease-in-out infinite alternate;
+}
+.topbar::after { height: 2px; animation-duration: 5s; }
+.game-card:hover { box-shadow: 0 0 0 1px #8d79ff55, 0 4px 22px #7761e545; }
+@keyframes ambient-drift {
+  from { opacity: .65; transform: translateX(-2%); }
+  to { opacity: 1; transform: translateX(2%); }
+}
+@media (max-width: 760px) {
+  .game-grid, #libGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+}
+@media (max-width: 520px) {
+  .game-grid, #libGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) { body::before, .topbar::after { animation: none; } }

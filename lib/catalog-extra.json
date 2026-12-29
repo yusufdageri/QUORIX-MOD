@@ -1,0 +1,542 @@
+{
+  "RPG": [
+    [
+      219990,
+      "Grim Dawn"
+    ],
+    [
+      899770,
+      "Last Epoch"
+    ],
+    [
+      238960,
+      "Path of Exile"
+    ],
+    [
+      2694490,
+      "Path of Exile 2"
+    ],
+    [
+      424370,
+      "Wolcen: Lords of Mayhem"
+    ],
+    [
+      1041720,
+      "Kingdoms of Amalur: Re-Reckoning"
+    ],
+    [
+      740130,
+      "Tales of ARISE"
+    ],
+    [
+      1971650,
+      "OCTOPATH TRAVELER II"
+    ],
+    [
+      1687950,
+      "Persona 5 Royal"
+    ],
+    [
+      1113000,
+      "Persona 4 Golden"
+    ],
+    [
+      2161700,
+      "Persona 3 Reload"
+    ]
+  ],
+  "Aksiyon": [
+    [
+      205100,
+      "Dishonored"
+    ],
+    [
+      403640,
+      "Dishonored 2"
+    ],
+    [
+      201810,
+      "Wolfenstein: The New Order"
+    ],
+    [
+      612880,
+      "Wolfenstein II: The New Colossus"
+    ],
+    [
+      1237970,
+      "Titanfall® 2"
+    ],
+    [
+      350080,
+      "Wolfenstein: The Old Blood"
+    ],
+    [
+      235460,
+      "METAL GEAR RISING: REVENGEANCE"
+    ],
+    [
+      234140,
+      "Mad Max"
+    ],
+    [
+      1139900,
+      "Ghostrunner"
+    ],
+    [
+      2144740,
+      "Ghostrunner 2"
+    ]
+  ],
+  "Macera": [
+    [
+      870780,
+      "CONTROL Ultimate Edition"
+    ],
+    [
+      1269640,
+      "Beacon Pines"
+    ],
+    [
+      1122680,
+      "The Artful Escape"
+    ],
+    [
+      972660,
+      "Spiritfarer®: Farewell Edition"
+    ],
+    [
+      206440,
+      "To the Moon"
+    ],
+    [
+      501300,
+      "What Remains of Edith Finch"
+    ],
+    [
+      388880,
+      "Oxenfree"
+    ],
+    [
+      1574310,
+      "OXENFREE II: Lost Signals"
+    ],
+    [
+      1332010,
+      "Stray"
+    ],
+    [
+      757310,
+      "Sable"
+    ],
+    [
+      638230,
+      "Journey"
+    ],
+    [
+      207610,
+      "The Walking Dead"
+    ],
+    [
+      261030,
+      "The Walking Dead: Season Two"
+    ]
+  ],
+  "Yarış": [
+    [
+      365960,
+      "rFactor 2"
+    ],
+    [
+      1066890,
+      "Automobilista 2"
+    ],
+    [
+      1097130,
+      "Circuit Superstars"
+    ],
+    [
+      2225070,
+      "Trackmania"
+    ],
+    [
+      11020,
+      "TrackMania Nations Forever"
+    ],
+    [
+      228380,
+      "Wreckfest"
+    ],
+    [
+      1839940,
+      "Dakar Desert Rally"
+    ],
+    [
+      609920,
+      "Hotshot Racing"
+    ]
+  ],
+  "Korku": [
+    [
+      1304930,
+      "The Outlast Trials"
+    ],
+    [
+      999220,
+      "Amnesia: Rebirth"
+    ],
+    [
+      424840,
+      "Little Nightmares"
+    ],
+    [
+      860510,
+      "Little Nightmares II"
+    ],
+    [
+      1262350,
+      "SIGNALIS"
+    ],
+    [
+      1670870,
+      "MADiSON"
+    ],
+    [
+      391720,
+      "Layers of Fear (2016)"
+    ],
+    [
+      1386900,
+      "Observer: System Redux"
+    ],
+    [
+      1622910,
+      "Still Wakes the Deep"
+    ]
+  ],
+  "Strateji": [
+    [
+      1336490,
+      "Against the Storm"
+    ],
+    [
+      1127400,
+      "Mindustry"
+    ],
+    [
+      916440,
+      "Anno 1800"
+    ],
+    [
+      779340,
+      "Total War: THREE KINGDOMS"
+    ],
+    [
+      201270,
+      "Total War: SHOGUN 2"
+    ],
+    [
+      1295500,
+      "Warhammer 40,000: Battlesector"
+    ],
+    [
+      590380,
+      "Into the Breach"
+    ],
+    [
+      212680,
+      "FTL: Faster Than Light"
+    ],
+    [
+      646570,
+      "Slay the Spire"
+    ],
+    [
+      607050,
+      "Wargroove"
+    ],
+    [
+      323190,
+      "Frostpunk"
+    ],
+    [
+      1601580,
+      "Frostpunk 2"
+    ]
+  ],
+  "Simülasyon": [
+    [
+      703080,
+      "Planet Zoo"
+    ],
+    [
+      493340,
+      "Planet Coaster"
+    ],
+    [
+      2688950,
+      "Planet Coaster 2"
+    ],
+    [
+      613100,
+      "House Flipper"
+    ],
+    [
+      1190970,
+      "House Flipper 2"
+    ],
+    [
+      1290000,
+      "PowerWash Simulator"
+    ],
+    [
+      2300320,
+      "Farming Simulator 25"
+    ],
+    [
+      641320,
+      "Cooking Simulator"
+    ],
+    [
+      1190000,
+      "Car Mechanic Simulator 2021"
+    ],
+    [
+      621060,
+      "PC Building Simulator"
+    ],
+    [
+      675010,
+      "MudRunner"
+    ],
+    [
+      1273400,
+      "Construction Simulator"
+    ]
+  ],
+  "Bağımsız": [
+    [
+      2379780,
+      "Balatro"
+    ],
+    [
+      1282730,
+      "Loop Hero"
+    ],
+    [
+      1533420,
+      "Neon White"
+    ],
+    [
+      1782210,
+      "Crab Game"
+    ],
+    [
+      1210320,
+      "Potion Craft: Alchemist Simulator"
+    ],
+    [
+      1637730,
+      "Crystal Project"
+    ],
+    [
+      774361,
+      "Blasphemous"
+    ],
+    [
+      2114740,
+      "Blasphemous 2"
+    ],
+    [
+      553420,
+      "TUNIC"
+    ],
+    [
+      1562430,
+      "DREDGE"
+    ],
+    [
+      1313140,
+      "Cult of the Lamb"
+    ],
+    [
+      1092790,
+      "Inscryption"
+    ],
+    [
+      257850,
+      "Hyper Light Drifter"
+    ],
+    [
+      418530,
+      "Spelunky 2"
+    ],
+    [
+      1253920,
+      "Rogue Legacy 2"
+    ],
+    [
+      764790,
+      "The Messenger"
+    ]
+  ],
+  "Bulmaca": [
+    [
+      1730590,
+      "The Entropy Centre"
+    ],
+    [
+      1677770,
+      "The Case of the Golden Idol"
+    ],
+    [
+      2716400,
+      "The Rise of the Golden Idol"
+    ],
+    [
+      288160,
+      "The Room"
+    ],
+    [
+      425580,
+      "The Room Two"
+    ],
+    [
+      1361320,
+      "The Room 4: Old Sins"
+    ],
+    [
+      1260520,
+      "Patrick's Parabox"
+    ],
+    [
+      1497440,
+      "COCOON"
+    ],
+    [
+      1931770,
+      "Chants of Sennaar"
+    ],
+    [
+      1382070,
+      "Viewfinder"
+    ],
+    [
+      231160,
+      "The Swapper"
+    ],
+    [
+      219890,
+      "Antichamber"
+    ],
+    [
+      473950,
+      "Manifold Garden"
+    ]
+  ],
+  "Spor": [
+    [
+      861650,
+      "Session: Skate Sim"
+    ],
+    [
+      681280,
+      "Descenders"
+    ],
+    [
+      711540,
+      "Lonely Mountains: Downhill"
+    ],
+    [
+      1190170,
+      "OlliOlli World"
+    ],
+    [
+      2290180,
+      "Riders Republic"
+    ]
+  ],
+  "Hayatta Kalma": [
+    [
+      1203620,
+      "Enshrouded"
+    ],
+    [
+      1169040,
+      "Necesse"
+    ],
+    [
+      1621690,
+      "Core Keeper"
+    ],
+    [
+      1604030,
+      "V Rising"
+    ],
+    [
+      1284190,
+      "The Planet Crafter"
+    ],
+    [
+      1149460,
+      "ICARUS"
+    ],
+    [
+      648800,
+      "Raft"
+    ],
+    [
+      962130,
+      "Grounded"
+    ],
+    [
+      313120,
+      "Stranded Deep"
+    ],
+    [
+      780310,
+      "The Riftbreaker"
+    ],
+    [
+      768200,
+      "Smalland: Survive the Wilds"
+    ],
+    [
+      1641960,
+      "Forever Skies"
+    ],
+    [
+      427410,
+      "Abiotic Factor"
+    ]
+  ],
+  "Nişancı": [
+    [
+      548430,
+      "Deep Rock Galactic"
+    ],
+    [
+      218620,
+      "PAYDAY 2"
+    ],
+    [
+      1272080,
+      "PAYDAY 3"
+    ],
+    [
+      519860,
+      "DUSK"
+    ],
+    [
+      964800,
+      "Prodeus"
+    ],
+    [
+      692890,
+      "Roboquest"
+    ],
+    [
+      1217060,
+      "Gunfire Reborn"
+    ]
+  ]
+}

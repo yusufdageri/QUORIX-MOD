@@ -1,0 +1,49 @@
+/* Brighter ambient lighting, with slower transitions. */
+body::before {
+  height: 440px;
+  background: radial-gradient(ellipse at 18% 0%, #8064ff4e, transparent 52%),
+    radial-gradient(ellipse at 83% 0%, #369bff41, transparent 48%);
+  animation-duration: 15s;
+}
+.topbar::after { height: 2px; animation-duration: 40s; opacity: .95; }
+.app-shell { padding-top: 32px; }
+.home-section { margin-top: 36px; padding: 22px; border-color: #65558c; box-shadow: 0 0 18px #7755ff18; }
+.home-section-title { margin-bottom: 18px; }
+.game-grid, #libGrid, .popular-grid, .recommend-rail { gap: 18px; }
+.game-card, .showcase-card, .setting-card {
+  border-color: #554873;
+  transition: border-color .34s ease, box-shadow .34s ease, transform .34s ease;
+}
+.game-card:hover, .showcase-card:hover { border-color: #a58cff; box-shadow: 0 0 22px #8666ff38; }
+.toast-stack { top: 76px; width: min(360px, 90vw); gap: 6px; align-items: flex-end; }
+.stack-notice {
+  width: fit-content; max-width: 100%; padding: 5px 8px 5px 11px;
+  gap: 7px; border-radius: 999px; font-size: 11px; line-height: 1.35;
+  animation-duration: .34s;
+}
+.notice-close { width: 21px; height: 21px; border-radius: 50%; font-size: 16px; }
+.notice-label { flex: 0 1 auto; }
+.hero::after { content: ""; position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: #ffffff24; pointer-events: none; }
+.hero-progress { height: 4px; z-index: 1; background: linear-gradient(90deg, #7463f5, #c3a4ff); box-shadow: 0 0 12px #a88aff99; transition: width .25s linear; }
+.hero-controls { right: 4%; }
+.recommend-rail { scroll-behavior: smooth; padding: 2px 2px 8px; }
+.recommend-rail .showcase-card { flex-basis: calc((100% - 72px) / 5); }
+.rail-controls button { transition: background .34s ease, border-color .34s ease; }
+.rail-controls button:hover { background: #40335d; border-color: #a58cff; }
+@media (max-width: 760px) {
+  .game-grid, #libGrid, .popular-grid { gap: 10px; }
+  .recommend-rail .showcase-card { flex-basis: 32%; }
+  .home-section { padding: 14px; margin-top: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .recommend-rail { scroll-behavior: auto; }
+  .hero-progress, .game-card, .showcase-card { transition: none; }
+}
+.category-bar { gap: 11px; padding: 8px 2px 14px; margin: 20px 0 10px; }
+.cat-btn { border-color: #574a76; }
+.home-genres { display: flex; flex-wrap: wrap; gap: 12px; }
+.home-section + .home-section { margin-top: 42px; }
+.hero { box-shadow: 0 0 28px #8064ff36, 0 10px 32px #0004; }
+.hero-content .primary-btn { box-shadow: 0 0 18px #987aff55; }
+.home-section-title h2 { font-size: 22px; }
+.settings-grid { gap: 24px; }

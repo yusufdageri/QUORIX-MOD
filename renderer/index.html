@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUORIX MOD</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="lighting.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="polish.css">
+  <link rel="stylesheet" href="flow.css">
+  <link rel="stylesheet" href="extras.css">
+  <script src="app.js" defer></script>
+  <script src="home.js" defer></script>
+  <script src="details.js" defer></script>
+  <script src="extras.js" defer></script>
+</head>
+<body>
+  <div class="intro-screen" aria-hidden="true">
+    <div class="intro-brand"><span class="intro-icon"><img src="../icon.png" alt=""></span><span class="intro-name">QUORIX <span>MOD</span></span></div>
+  </div>
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-7H9v7H3z"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9 5 4h14l2 5v3a3 3 0 0 1-5 2 3 3 0 0 1-4 0 3 3 0 0 1-4 0 3 3 0 0 1-5-2zM5 15v6h14v-6M9 21v-6h6v6M3 9h18"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16.5 7.5-3 6-6 3 3-6z"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="16" rx="1.5"/><path d="m17 5 3-1 3 15-3 1z"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="m9 3-.7 2.6-2 .9-2.4-.7-2 3.5 1.9 1.9v2.5L2 15.5l2 3.5 2.5-.7 2 .9L9 22h4l.7-2.8 2-.9 2.4.7 2-3.5-1.9-1.8v-2.5l1.9-1.9-2-3.5-2.5.7-2-.9L13 3z"/><circle cx="11" cy="12.5" r="3"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-3 18"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M7 7h10c3 0 4 3 5 9 .6 4-2.8 5-5 2l-2-3H9l-2 3c-2.2 3-5.6 2-5-2 1-6 2-9 5-9z"/><path d="M7 9v5m-2.5-2.5h5M16 10h.01m3 3h.01"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6m0 4h.01"/></symbol>
+    <symbol id="i-restart" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-min" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-restore" viewBox="0 0 24 24"><path d="M8 8V4h12v12h-4"/><rect x="4" y="8" width="12" height="12" rx="2"/></symbol>
+    <symbol id="i-max" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  </svg>
+
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" aria-label="QUORIX MOD">
+        <span class="brand-icon">QM</span>
+        <span class="brand-name">QUORIX <span>MOD</span></span>
+      </div>
+      <nav class="tabs" aria-label="Ana gezinme">
+        <button class="tab active" data-tab="home" aria-selected="true"><svg class="icon"><use href="#i-home"/></svg> Ana sayfa</button>
+        <button class="tab" data-tab="discover" aria-selected="false">
+          <svg class="icon"><use href="#i-store"/></svg> Mağaza
+        </button>
+        <button class="tab" data-tab="library" aria-selected="false">
+          <svg class="icon"><use href="#i-library"/></svg> Kütüphane
+          <span id="libCount" class="badge">0</span>
+        </button>
+        <button class="tab" data-tab="settings" aria-selected="false">
+          <svg class="icon"><use href="#i-settings"/></svg> Ayarlar
+        </button>
+      </nav>
+
+      <div class="wb-controls">
+      <button class="wb-btn" id="winMin" title="Küçült"><svg class="icon"><use href="#i-min"/></svg></button>
+      <button class="wb-btn" id="winMax" title="Büyüt"><svg class="icon"><use href="#i-max"/></svg></button>
+      <button class="wb-btn wb-close" id="winClose" title="Kapat"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section id="tab-home" class="panel active">
+      <div class="home-heading"><div><h1>Ana sayfa</h1></div></div>
+      <div class="hero" id="homeHero" aria-label="Öne çıkan oyunlar" aria-roledescription="karusel">
+        <div class="hero-art" id="heroArt"></div><div class="hero-shade"></div>
+        <div class="hero-content"><span class="hero-tag">ÖNE ÇIKAN OYUN</span><h2 id="heroTitle"></h2><p id="heroDescription"></p><button class="primary-btn" id="heroStore">Mağazada incele</button></div>
+        <button class="hero-arrow prev" id="heroPrev" aria-label="Önceki oyun">‹</button><button class="hero-arrow next" id="heroNext" aria-label="Sonraki oyun">›</button>
+        <div class="hero-controls"><div id="heroDots" class="hero-dots"></div><span id="heroCountdown"></span></div>
+        <div class="hero-progress" id="heroProgress"></div>
+      </div>
+      <section class="home-section"><div class="home-section-title"><div><div class="section-label">SENİN İÇİN</div><h2>Önerilen oyunlar</h2></div><div class="rail-controls"><button id="recPrev" aria-label="Önceki öneriler">‹</button><button id="recNext" aria-label="Sonraki öneriler">›</button></div></div><div id="recommendRail" class="recommend-rail"></div></section>
+      <section class="home-section"><div class="home-section-title"><div><div class="section-label">VİTRİN</div><h2>Popüler oyunlar</h2></div><div class="rail-controls"><button id="popPrev" aria-label="Önceki popüler oyunlar">‹</button><button id="popNext" aria-label="Sonraki popüler oyunlar">›</button></div></div><div id="homePopular" class="popular-grid"></div></section>
+      <section class="home-section" id="recentSection" hidden><div class="home-section-title"><div><div class="section-label">KOLEKSİYONUN</div><h2>Son eklenenler</h2></div><button class="secondary-btn" data-go="library">Kütüphaneye git</button></div><div id="homeRecent" class="popular-grid"></div></section>
+      <section class="home-section"><div class="home-section-title"><div><div class="section-label">KEŞFET</div><h2>Türlere göz at</h2></div></div><div id="homeGenres" class="home-genres"></div></section>
+      <div id="homeShelves"></div>
+    </section>
+    <section id="tab-discover" class="panel" hidden>
+      <div class="discover-header">
+        <h1 class="page-title">Mağaza</h1>
+      <div class="search-row">
+        <form id="searchForm" class="search-box" role="search">
+          <svg class="icon search-icon"><use href="#i-search"/></svg>
+          <input id="searchInput" type="search" placeholder="Oyun adı veya App ID ara..." autocomplete="off" spellcheck="false" aria-label="Steam oyunu ara">
+          <button class="search-btn" type="submit">Ara</button>
+        </form>
+      </div>
+      </div>
+
+      <div class="category-bar" id="categoryBar">
+        <button class="cat-btn active" data-cat="all" aria-pressed="true">Tümü</button>
+        <button class="cat-btn" data-cat="RPG">RPG</button>
+        <button class="cat-btn" data-cat="Aksiyon">Aksiyon</button>
+                <button class="cat-btn" data-cat="Nişancı">Nişancı</button>
+        <button class="cat-btn" data-cat="Yarış">Yarış</button>
+        <button class="cat-btn" data-cat="Spor">Spor</button>
+        <button class="cat-btn" data-cat="Hayatta Kalma">Hayatta Kalma</button>
+        <button class="cat-btn" data-cat="Korku">Korku</button>
+        <button class="cat-btn" data-cat="Macera">Macera</button>
+        <button class="cat-btn" data-cat="Strateji">Strateji</button>
+        <button class="cat-btn" data-cat="Simülasyon">Simülasyon</button>
+        <button class="cat-btn" data-cat="Bağımsız">Bağımsız</button>
+        <button class="cat-btn" data-cat="Bulmaca">Bulmaca</button>
+      </div>
+
+
+      <div class="section-heading">
+        <div>
+          
+          <h2 id="resultsTitle">Öne Çıkanlar</h2>
+        </div>
+        <span id="resultCount" class="count-pill" hidden>0 oyun</span>
+      </div>
+
+      <div id="grid" class="game-grid"></div>
+
+      <div id="empty" class="empty-state">
+        <div class="empty-art"><svg class="icon"><use href="#i-search"/></svg></div>
+        <h3>Bir oyun keşfet</h3>
+        <p>Başlamak için arama çubuğuna bir oyun adı veya App ID yaz.</p>
+      </div>
+
+      <div class="pagination" id="pagination"></div>
+    </section>
+
+    <section id="tab-library" class="panel" hidden>
+      <div class="page-heading">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> KOLEKSİYON</div>
+        <h1>Kütüphane<span class="gradient-text">.</span></h1>
+        <p>Eklediğin Steam oyunlarına buradan ulaşabilirsin.</p>
+      </div>
+      <div class="section-heading">
+        <div>
+          <div class="section-label">OYUNLARIN</div>
+          <h2>Oyun koleksiyonu</h2>
+        </div>
+      </div>
+      <div id="libGrid" class="game-grid"></div>
+      <div id="libPagination" class="pagination"></div>
+      <div id="libEmpty" class="empty-state">
+        <div class="empty-art"><svg class="icon"><use href="#i-library"/></svg></div>
+        <h3>Henüz kütüphanen boş...</h3>
+        <p>Mağaza bölümünden oyun arayıp + düğmesiyle koleksiyonuna ekleyebilirsin.</p>
+        <button class="primary-btn" data-go="discover">Mağazaya git</button>
+      </div>
+    </section>
+
+    <section id="tab-settings" class="panel" hidden>
+      <div class="page-heading">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> TERCİHLER</div>
+        <h1>Ayarlar<span class="gradient-text">.</span></h1>
+        <p>Steam kurulum yolunu ve bakım araçlarını yönet.</p>
+      </div>
+      <div class="settings-grid">
+        <article class="setting-card">
+          <div class="setting-icon"><svg class="icon"><use href="#i-folder"/></svg></div>
+          <h2>Steam Kurulum Yolu</h2>
+          <p>Steam'in kurulu olduğu klasörü seç veya yolunu gir.</p>
+          <label for="steamPath">Kurulum dizini</label>
+          <div class="input-row">
+            <input id="steamPath" type="text" placeholder="C:\Program Files (x86)\Steam">
+            <button id="browseBtn" class="secondary-btn" type="button">
+              <svg class="icon"><use href="#i-folder"/></svg> Klasör Seç
+            </button>
+          </div>
+          <div id="steamHint" class="hint" aria-live="polite">Kurulum yolu yerel olarak saklanır.</div>
+        </article>
+        <article class="setting-card">
+          <div class="setting-icon"><svg class="icon"><use href="#i-restart"/></svg></div>
+          <h2>Bakım Araçları</h2>
+          <p>Steam'i yeniden başlat veya altyapıyı onar.</p>
+          <button id="restartSteamBtn" class="primary-btn" type="button">
+            <svg class="icon"><use href="#i-restart"/></svg> Steam'i Yeniden Başlat
+          </button>
+          <button id="repairBtn" class="secondary-btn" type="button" style="margin-top:10px;">
+            <svg class="icon"><use href="#i-restart"/></svg> Altyapıyı Yeniden Kur
+          </button>
+          <div class="hint">Yerel Lua kayıtlarını karşılaştırır ve eksik kopyaları yeniler. Farklı dosyalar yedeklenir. Kaynak yoksa kayıt atlanır.</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="toastStack" class="toast-stack" role="status" aria-live="polite"></div>
+</body>
+</html>
