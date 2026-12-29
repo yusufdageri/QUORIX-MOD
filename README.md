@@ -1,4 +1,4 @@
-# QUORIX MOD v3.0.0
+# 🐀 QUORIX MOD v3.0.0
 
 Steam oyunlarını ara, kütüphanene ekle. Sade, hızlı, açık kaynak.
 
@@ -27,10 +27,8 @@ Node.js 22 veya üzeri ve Windows önerilir. Steam entegrasyonu için Steam kuru
 
 Testler için `npm test`, Windows kurulum paketi için `npm run build` çalıştırın. Çıktı `dist/` içindedir.
 
-GitHub'a yüklemeden önce package.json içindeki KULLANICI yer tutucularını kendi
-GitHub kullanıcı adınızla değiştirin. `.gitignore` içinde icon.ico yer alır.
-Simgenin dağıtım hakkı sizdeyse `git add -f icon.ico` ile depoya ekleyin.
-Windows derlemesi bu dosyayı kullanır.
+`icon.ico` derleme için gereklidir ve repoda bulunur.
+
 
 ## 🚀 Kullanım
 
@@ -47,6 +45,18 @@ Mevcut sürümde üçüncü taraf steamtools.games entegrasyonu bulunur. "Lua bu
 Yerel `lib/lua.js` dosyasında GitHub ManifestHub yedek kodu da bulunuyor.
 Bu kaynakların erişilebilirliği veya kullanım izinleri garanti edilmez.
 Yalnızca yetkili olduğunuz dosyalarla çalışın.
+
+## Sürüm Dosyaları
+
+- `release.json` — otomatik güncelleme kontrolü için sürüm bilgisi
+- `RELEASE_NOTES.md` — GitHub release açıklaması
+
+## Görsel dosyaları ve lisans
+
+`icon.png` ve `logo.png` önceki proje paketinden devralındı.
+Özgün kaynakları ve lisansları doğrulanmadı. Dağıtmadan önce hak sahiplerini
+ve kullanım izinlerini doğrulayın. GPL lisansı üçüncü taraf görseller için
+kendiliğinden izin sağlamaz.
 
 ## 🏗️ Mimari
 
