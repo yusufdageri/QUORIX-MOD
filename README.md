@@ -85,5 +85,3 @@ Valve, Steam, Rockstar, Ubisoft ve EA ile ilişkili değildir. Steam Kullanım �
 ## 🙏 Teşekkürler
 
 Electron, Steam Web API ve kullanılan üçüncü taraf hizmetlerin geliştiricilerine teşekkürler.
-
-QUORIX MOD — I can make anything — you just need the right teeth for it. 🐀
