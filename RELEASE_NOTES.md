@@ -1,36 +1,34 @@
-# 🚀 QUORIX MOD v3.0.0
+QUORIX MOD v3.1.0
 
-QUORIX MOD bu güncellemeyle daha kişisel, akıcı ve düzenli bir arayüze kavuşuyor.
+✨ Yeni özellikler
 
-## ✨ Yeni özellikler
-- Katalog 129 yeni oyunla genişletildi.
-- Oyun detay ekranı eklendi.
-- Geliştirici, yayıncı, tür ve çıkış bilgileri gösteriliyor.
-- Ana sayfaya yeni oyun vitrinleri eklendi.
-- Açılışa özel QM ve QUORIX MOD introsu eklendi.
+- Kütüphane istatistikleri daha düzenli grafiklerle yenilendi.
+- Kütüphane tür dağılımı ve toplam oyun sayısı daha anlaşılır gösteriliyor.
+- Ayarlar sekmesi yeniden düzenlendi.
+- Türkçe, İngilizce, Rusça ve Arapça temel dil seçenekleri geliştirildi.
+- Kapak görseli önbelleği ve önbelleği temizleme seçeneği iyileştirildi.
 
-## 🎨 Görünüm ve kişiselleştirme
-- Koyu ve açık tema seçenekleri eklendi.
-- Mavi, mor ve turkuaz renk paletleri sunuldu.
-- İngilizce, Rusça ve Arapça temel arayüz çevirileri eklendi.
-- Menü ve kategori düğmelerine mavi ışık animasyonları eklendi.
-- Işık çizgileri imlecin bulunduğu noktadan iki yana açılıyor.
-- Kategoriler alfabetik sıralandı, Tümü düğmesi başa taşındı.
-- Kategori düğmeleri ekran genişliğine dağıtıldı.
+🎨 Tema ve kişiselleştirme
 
-## 📚 Kütüphane ve mağaza
-- Tür dağılımı için kütüphane grafikleri eklendi.
-- Mağazadaki ek filtre satırı kaldırıldı.
-- Kapak görsellerine yerel önbellek eklendi.
+- Açık ve koyu tema seçenekleri düzenlendi.
+- Mavi, mor ve turkuaz renk paletleri geliştirildi.
+- Ayarlar kartlarının yerleşimi daha dengeli hale getirildi.
+- Koyu tema kontrastı iyileştirildi.
 
-## 🔔 Güncelleme takibi
-- GitHub'daki son sürümü kontrol etme desteği eklendi.
-- Yeni sürüm bulunduğunda bildirim ve sürüm bağlantısı gösteriliyor.
+📚 Kütüphane ve mağaza
 
-## 🔧 İyileştirmeler
-- Ayarlar ekranı yeniden düzenlendi.
-- Yerel Lua bakım aracı kayıtları karşılaştırıyor.
-- Farklı yerel Lua dosyaları yenilenmeden önce yedekleniyor.
-- Kurulumda QUORIX simgesi kullanılıyor.
-- Çeviri işlemleri arayüz değişikliklerine daha hedefli uygulanıyor.
-- Mevcut 5 otomatik test başarıyla tamamlandı.
+- Kütüphane istatistikleri daha az yer kaplayacak şekilde düzenlendi.
+- Tür dağılımı çubukları daha okunur hale getirildi.
+- Mağaza ve kütüphane görünümündeki boşluklar iyileştirildi.
+
+🔔 Güncelleme bildirimleri
+
+- GitHub üzerinden son sürüm kontrolü korunarak v3.1.0 bilgileriyle güncellendi.
+- Yeni sürüm yayımlandığında bildirim ve güncelleme bağlantısı gösteriliyor.
+
+🔧 İyileştirmeler
+
+- Oyun kataloğu ve oyun ekleme akışı değiştirilmedi.
+- `lib/lua.js` dosyası korunarak mevcut Lua kaynakları aynı bırakıldı.
+- Ayarlar ve kütüphane ekranlarında daha düzenli görünüm sağlandı.
+- 5 otomatik test başarıyla tamamlandı.
