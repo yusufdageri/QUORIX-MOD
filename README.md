@@ -79,8 +79,18 @@ GitHub Issues üzerinden işletim sistemi, Node sürümü, tekrar adımları ve 
 Proje kodu GPL-3.0-only altında sunulur. Koşullar için LICENSE dosyasına bakın. Dağıtılan türevlerde lisans ve karşılık gelen kaynak yükümlülükleri geçerlidir. Üçüncü taraf görseller ve markalar kendi hak sahiplerine aittir.
 
 ## ⚖️ Yasal uyarı
+Bu proje yalnızca **eğitim ve araştırma** amaçlıdır.
 
-Valve, Steam, Rockstar, Ubisoft ve EA ile ilişkili değildir. Steam Kullanım Şartları geçerli olabilir. Oyunları satın almanızı öneririz.
+- **Steam Kullanım Şartları**'na aykırı olabilir.
+- Oyunları **satın almanızı** öneririz.
+- Bu program **oyun indirmez**; yalnızca Steam'in yerel klasörüne lua dosyası yazar.
+- Kullanımdan doğacak her türlü sorundan (hesap banı, veri kaybı, yasal sorunlar) **geliştirici sorumlu değildir**.
+- **Ana Steam hesabınızla test etmeyin**, yan hesap kullanın.
+- Bu programı kullanarak tüm riski kabul etmiş sayılırsınız.
+- Yalnızca kullanmaya yetkili olduğunuz dosyalarla çalışın.
+- Yapılandırmanızı önceden yedekleyin.
+
+**Bu araç, herhangi bir oyun yayıncısı veya Valve Corporation ile ilişkili değildir.**.
 
 ## 🙏 Teşekkürler
 
